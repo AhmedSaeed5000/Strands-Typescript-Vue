@@ -1,0 +1,141 @@
+{
+ "root": "vue/strands-typescript",
+ "savedAt": "2026-11-30",
+ "pages": [
+  {
+   "url": "/vue/strands-typescript",
+   "name": "Quickstart",
+   "group": "Search⌘K"
+  },
+  {
+   "url": "/vue/strands-typescript/build-with-agents",
+   "name": "Build with agents",
+   "group": "Search⌘K"
+  },
+  {
+   "url": "/vue/strands-typescript/intelligence/overview",
+   "name": "Intelligence",
+   "group": "Search⌘K"
+  },
+  {
+   "url": "/vue/strands-typescript/frontend-tools",
+   "name": "Frontend Tools",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/vue/strands-typescript/webmcp",
+   "name": "WebMCP",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/vue/strands-typescript/multi-agent/subagents",
+   "name": "Sub-agents",
+   "group": "Agent capabilities > Strands Agents (TypeScript)"
+  },
+  {
+   "url": "/vue/strands-typescript/telemetry",
+   "name": "Open-source telemetry",
+   "group": "Other > Troubleshooting"
+  },
+  {
+   "url": "/vue/strands-typescript/community-frameworks",
+   "name": "Community frameworks",
+   "group": "Other > Troubleshooting"
+  },
+  {
+   "url": "/vue/strands-typescript/prebuilt-components",
+   "name": "Prebuilt Components",
+   "group": "Basics > Chat"
+  },
+  {
+   "url": "/vue/strands-typescript/prebuilt-components/copilot-threads-drawer",
+   "name": "Threads Drawer",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/vue/strands-typescript/headless-threads",
+   "name": "Headless Threads",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/vue/strands-typescript/custom-look-and-feel/slots",
+   "name": "Slots (Subcomponents)",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/vue/strands-typescript/custom-look-and-feel/headless-ui",
+   "name": "Fully Headless UI",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/vue/strands-typescript/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/vue/strands-typescript/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/vue/strands-typescript/shared-state",
+   "name": "Shared State",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/vue/strands-typescript/shared-state/rendering-in-app",
+   "name": "Render agent state in your app",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/vue/strands-typescript/shared-state/agent-readonly",
+   "name": "Agent Read-Only Context",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/vue/strands-typescript/generative-ui/mcp-apps",
+   "name": "MCP Apps",
+   "group": "Generative UI > Open-ended"
+  },
+  {
+   "url": "/vue/strands-typescript/human-in-the-loop",
+   "name": "HITL Overview",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/vue/strands-typescript/human-in-the-loop/useInterrupt",
+   "name": "Pausing the Agent for Input",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/vue/strands-typescript/human-in-the-loop/headless",
+   "name": "Headless Interrupts",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/vue/strands-typescript/human-in-the-loop/governed-actions",
+   "name": "Governed Action Approval UI",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/vue/strands-typescript/inspector",
+   "name": "Inspector",
+   "group": "Backend > Debugging"
+  },
+  {
+   "url": "/vue/strands-typescript/vs-code-extension",
+   "name": "VS Code Extension",
+   "group": "Backend > Debugging"
+  },
+  {
+   "url": "/vue/strands-typescript/deploy-agentcore",
+   "name": "AWS AgentCore",
+   "group": "Agent capabilities > Strands Agents (TypeScript)"
+  },
+  {
+   "url": "/vue/strands-typescript/threads-import",
+   "name": "Add to Existing Threads",
+   "group": "Agent capabilities > Strands Agents (TypeScript)"
+  }
+ ]
+}

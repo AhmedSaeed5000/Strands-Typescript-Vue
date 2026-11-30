@@ -1,67 +1,29 @@
-# Doc drift changelog
+# Doc snapshot changelog
 
-What the CopilotKit docs changed under this repo, written by the sync on
-`/doc-sync`. Only pages that actually moved are recorded — a sync that finds
-everything unchanged writes nothing here at all.
+What each `drift.mjs --sync` took into the snapshot (newest first).
 
-Holds the 3 most recent dated entries. When a change lands on a fourth
-date, the oldest entry is dropped. Entries are counted, not aged, so a gap of
-weeks between changes does not expire anything.
+## 2026-11-30
 
-## 2026-11-17
-
-### 12:57 UTC — 9 pages, highest severity none
-
-**Info — Components and surfaces**
-
-`/strands-typescript/generative-ui/components` · route `/generative-ui/components`
-
-Now tracked for the first time.
-
-**Info — Catalogs**
-
-`/strands-typescript/generative-ui/components/catalogs` · route `/generative-ui/components/catalogs`
-
-Now tracked for the first time.
-
-**Info — Adopt from A2UI**
-
-`/strands-typescript/generative-ui/components/from-a2ui` · route `/generative-ui/components/from-a2ui`
-
-Now tracked for the first time.
-
-**Info — Markdown mode**
-
-`/strands-typescript/generative-ui/components/markdown-mode` · route `/generative-ui/components/markdown-mode`
-
-Now tracked for the first time.
-
-**Info — Standard catalog**
-
-`/strands-typescript/generative-ui/components/standard-catalog` · route `/generative-ui/components/standard-catalog`
-
-Now tracked for the first time.
-
-**Info — State and actions**
-
-`/strands-typescript/generative-ui/components/state-and-actions` · route `/generative-ui/components/state-and-actions`
-
-Now tracked for the first time.
-
-**Info — Surfaces**
-
-`/strands-typescript/generative-ui/components/surfaces` · route `/generative-ui/components/surfaces`
-
-Now tracked for the first time.
-
-**Info — Theming**
-
-`/strands-typescript/generative-ui/components/theming` · route `/generative-ui/components/theming`
-
-Now tracked for the first time.
-
-**Info — Transports**
-
-`/strands-typescript/generative-ui/components/transports` · route `/generative-ui/components/transports`
-
-Now tracked for the first time.
+- prebuilt-components: NEW new (+67 / -0)
+- headless-threads: NEW new (+180 / -0)
+- prebuilt-components/copilot-threads-drawer: NEW new (+244 / -0)
+- (root): NEW new (+198 / -0)
+- generative-ui/tool-rendering: NEW new (+129 / -0)
+- custom-look-and-feel/slots: NEW new (+278 / -0)
+- generative-ui/mcp-apps: NEW new (+149 / -0)
+- generative-ui/tool-based: NEW new (+86 / -0)
+- frontend-tools: NEW new (+84 / -0)
+- custom-look-and-feel/headless-ui: NEW new (+184 / -0)
+- human-in-the-loop: NEW new (+187 / -0)
+- shared-state/rendering-in-app: NEW new (+123 / -0)
+- shared-state: NEW new (+229 / -0)
+- shared-state/agent-readonly: NEW new (+72 / -0)
+- human-in-the-loop/headless: NEW new (+117 / -0)
+- human-in-the-loop/useInterrupt: NEW new (+303 / -0)
+- multi-agent/subagents: NEW new (+319 / -0)
+- vs-code-extension: NEW new (+125 / -0)
+- threads-import: NEW new (+271 / -0)
+- human-in-the-loop/governed-actions: NEW new (+243 / -0)
+- webmcp: NEW new (+161 / -0)
+- inspector: NEW new (+360 / -0)
+- sidebar: baseline saved (27 pages)
