@@ -1,6 +1,6 @@
 # Findings: CopilotKit docs, AWS Strands (TypeScript) + Vue
 
-Open doc defects for https://docs.copilotkit.ai/vue/strands-typescript (Vue 3 + Vite frontend, Strands Agents TypeScript backend over `@ag-ui/aws-strands`), found by following each page verbatim in this harness. **No page has been probed yet (owner hold before OpenAI calls):** every entry below comes from reading the rendered docs and building the code; those marked *unconfirmed* still need probe evidence.
+Open doc defects for https://docs.copilotkit.ai/vue/strands-typescript (Vue 3 + Vite frontend, Strands Agents TypeScript backend over `@ag-ui/aws-strands`), found by following each page verbatim in this harness. **No page has been probed (owner, 2026-11-30: film directly on CI).** Every entry below comes from reading the rendered docs and building the code; those marked *unconfirmed* are not yet confirmed by a run.
 Stack: @copilotkit/vue 1.90.2, @copilotkit/runtime 1.90.2 (npm latest), @ag-ui/client 1.0.5, vue 3.5.46, vite 8.4.0; @strands-agents/sdk 1.27.0, @ag-ui/aws-strands 1.0.2, express 5.3.0, @modelcontextprotocol/sdk 1.32.2, openai 6.49.0 (harness-added, #15); Node 24, npm 11; Microsoft Windows 11 Pro. Docs: https://docs.copilotkit.ai/vue/strands-typescript (snapshot 2026-11-30).
 
 ## Dev blockers
@@ -11,12 +11,12 @@ Stack: @copilotkit/vue 1.90.2, @copilotkit/runtime 1.90.2 (npm latest), @ag-ui/c
 - **Result:** following the page gives a Vue chat that talks to CopilotKit's own BuiltInAgent, never to a Strands agent. **Confirmed by harness:** every other page runs on `my-copilot-app/server.strands.ts` (`HttpAgent` to `backend/main.ts`, the React quickstart's TypeScript `main.ts`: `StrandsAgent` + `createStrandsApp`), which a Vue reader would have to find and wire alone.
 
 ### [Shared State](https://docs.copilotkit.ai/vue/strands-typescript/shared-state)
-**#4 The Strands agent is a set of showcase fragments: base class, tool and agent are never shown** *(unconfirmed by probe)*.
+**#4 The Strands agent is a set of showcase fragments: base class, tool and agent are never shown** *(from the docs; unconfirmed by a run)*.
 - **Doc:** `export class ShowcaseStrandsAgent extends BoardStateStrandsAgent { ... }`; `toolBehaviors: { set_notes: { stateFromArgs: notesStateFromArgs } }`; `withStateContext` calls `formatPreferencesBlock(state.preferences)`; `notesStateFromArgs` calls `parseToolInput(...)`; "Pass `config` to `ShowcaseStrandsAgent` with your Strands `Agent`."
 - **Result:** `BoardStateStrandsAgent`, `formatPreferencesBlock` and `parseToolInput` are never defined or imported, and the `set_notes` tool that writes the notes is never shown, nor the Strands `Agent` it belongs to. The file does not load as published. **Harness:** `backend/shared-state/src/agent/` stands in `StrandsAgent` for the base class and adds a `set_notes` tool and helpers (all `ADDED:`).
 
 ### [Render agent state in your app](https://docs.copilotkit.ai/vue/strands-typescript/shared-state/rendering-in-app)
-**#5 No agent on either page reads or writes the canvas's `items`** *(unconfirmed by probe)*.
+**#5 No agent on either page reads or writes the canvas's `items`** *(from the docs; unconfirmed by a run)*.
 - **Doc:** "Ask the agent to mark the prototype item as done. The item's `data-done` changes to `true` on the canvas"; the page shows only the Vue canvas (`items: { id; label; done }[]`) and calls the agent "the same agent" as Shared State.
 - **Result (expected):** the Shared State agent's `withStateContext` copies only `preferences` and `todos` into the model context and its only state tool is `set_notes` (writes `notes`), so the agent never sees `items` and cannot change `data-done`.
 
@@ -29,7 +29,7 @@ Stack: @copilotkit/vue 1.90.2, @copilotkit/runtime 1.90.2 (npm latest), @ag-ui/c
 
 - **#2** All guide pages: `runtime-url="/api/copilotkit"` 404s on Vite (no proxy or runtime on the Vite origin is shown; the quickstart's runtime is on its own port).
 - **#3** Prebuilt Components / Threads Drawer / Headless UI / Headless Threads: `agent-id` "my-agent" / "support" that no runtime on any page registers.
-- **#6** useInterrupt / Headless Interrupts *(level to be decided by probe)*: `interrupt-agent.ts` uses `ResumeEnvelope` and `readResume` (never shown; the cancel/answer shapes are only described), no imports, and "a dedicated interrupt agent" that is never shown; `gen-ui-interrupt` / `interrupt-headless` are never registered; Headless Interrupts shows no agent at all. `MeetingChat.vue`'s comment says "The LangGraph adapter sends the interrupt value as a JSON string".
+- **#6** useInterrupt / Headless Interrupts *(unconfirmed by a run)*: `interrupt-agent.ts` uses `ResumeEnvelope` and `readResume` (never shown; the cancel/answer shapes are only described), no imports, and "a dedicated interrupt agent" that is never shown; `gen-ui-interrupt` / `interrupt-headless` are never registered; Headless Interrupts shows no agent at all. `MeetingChat.vue`'s comment says "The LangGraph adapter sends the interrupt value as a JSON string".
 - **#8** Slots: two different snippets are both titled `SupportChat.vue`.
 - **#9** Headless Threads: `server.ts` uses `agent` and `verifyAppSession` without defining them.
 - **#10** Tool Rendering: `WeatherToolCard` reads `parameters.city`, the backend tool's argument is `location`; the tool snippet uses `tool`, `z` and `getWeatherImpl` with no imports or definition, and no agent is shown that mounts it.

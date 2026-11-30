@@ -17,15 +17,15 @@
    "child": false,
    "docPath": "",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [
     1
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls",
-    "Issue (doc-only): only sets up BuiltInAgent, never connects a Strands agent."
+    "Issue: only sets up BuiltInAgent, never connects a Strands agent."
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "prebuilt-components",
@@ -35,15 +35,16 @@
    "child": true,
    "docPath": "prebuilt-components",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     3
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "slots",
@@ -53,15 +54,16 @@
    "child": true,
    "docPath": "custom-look-and-feel/slots",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     8
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "headless-ui",
@@ -71,15 +73,16 @@
    "child": true,
    "docPath": "custom-look-and-feel/headless-ui",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     3
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "threads-drawer",
@@ -89,15 +92,16 @@
    "child": true,
    "docPath": "prebuilt-components/copilot-threads-drawer",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     3
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls (Intelligence key now available)"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "headless-threads",
@@ -107,16 +111,17 @@
    "child": true,
    "docPath": "headless-threads",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     3,
     9
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls (Intelligence key now available)"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "frontend-tools",
@@ -126,14 +131,15 @@
    "child": true,
    "docPath": "frontend-tools",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "tool-based",
@@ -143,14 +149,15 @@
    "child": true,
    "docPath": "generative-ui/tool-based",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "tool-rendering",
@@ -160,15 +167,16 @@
    "child": true,
    "docPath": "generative-ui/tool-rendering",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     10
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "mcp-apps",
@@ -178,15 +186,16 @@
    "child": true,
    "docPath": "generative-ui/mcp-apps",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     11
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "shared-state",
@@ -196,17 +205,17 @@
    "child": true,
    "docPath": "shared-state",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [
     2,
     4,
     14
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls",
-    "Suspected blocker (doc-only, unconfirmed): BoardStateStrandsAgent, set_notes tool and helpers never shown."
+    "Issue: BoardStateStrandsAgent, the set_notes tool and the agent are never shown; needs guesswork."
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "shared-state-rendering",
@@ -216,16 +225,16 @@
    "child": true,
    "docPath": "shared-state/rendering-in-app",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [
     2,
     5
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls",
-    "Suspected blocker (doc-only, unconfirmed): no agent reads or writes items."
+    "Issue: the agent never sees or writes the canvas items, so data-done can't change."
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "shared-state-readonly",
@@ -235,14 +244,15 @@
    "child": true,
    "docPath": "shared-state/agent-readonly",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "hitl",
@@ -252,15 +262,16 @@
    "child": true,
    "docPath": "human-in-the-loop",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     6
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "use-interrupt",
@@ -270,15 +281,16 @@
    "child": true,
    "docPath": "human-in-the-loop/useInterrupt",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     6
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "headless-interrupts",
@@ -288,15 +300,16 @@
    "child": true,
    "docPath": "human-in-the-loop/headless",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     6
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "governed-actions",
@@ -306,15 +319,16 @@
    "child": true,
    "docPath": "human-in-the-loop/governed-actions",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     12
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "webmcp",
@@ -324,15 +338,16 @@
    "child": true,
    "docPath": "webmcp",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [
     2,
     13
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "subagents",
@@ -342,17 +357,17 @@
    "child": true,
    "docPath": "multi-agent/subagents",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [
     2,
     7,
     15
    ],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls",
-    "Blocker (doc-only): the delegation log has no Vue code (Code tab is React only)."
+    "Issue: the delegation log (main feature) has no Vue code; Code tab is React only."
    ],
-   "links": []
+   "links": [],
+   "probed": false
   },
   {
    "id": "threads-import",
@@ -365,7 +380,7 @@
    "status": "N/A",
    "findings": [],
    "notes": [
-    "not probed yet: owner hold before OpenAI calls (Intelligence key now available); in scope (owner decision, 2026-11-30)"
+    "not filmable: CLI only, no demo route"
    ],
    "links": []
   },
