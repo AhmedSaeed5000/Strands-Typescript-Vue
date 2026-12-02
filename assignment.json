@@ -281,12 +281,14 @@
    "child": true,
    "docPath": "human-in-the-loop/useInterrupt",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
     2,
-    6
+    6,
+    17
    ],
    "notes": [
+    "Issue: Error: readResume is not defined (persists in 1.90.2) (team status document).",
     "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
    "links": [],
@@ -300,12 +302,14 @@
    "child": true,
    "docPath": "human-in-the-loop/headless",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
     2,
-    6
+    6,
+    18
    ],
    "notes": [
+    "Issue: the agent backend snippet is missing (persists in 1.90.2) (team status document).",
     "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
    ],
    "links": [],

@@ -25,6 +25,14 @@ Stack: @copilotkit/vue 1.90.2, @copilotkit/runtime 1.90.2 (npm latest), @ag-ui/c
 - **Doc:** subtitle "Decompose work across multiple specialized agents with a visible delegation log."; under "Rendering a live delegation log": "On the frontend, the delegation log is a reactive render of the `delegations` slot." (no code follows). The page's Code tab has the frontend only as React (`page.tsx`, `delegation-log.tsx`).
 - **Result:** a Vue reader has nothing to render the log with. **Harness:** the backend is built (tools and `state.ts` verbatim, supervisor from the Code tab's `agent.ts`) and the route has a plain `CopilotChat`.
 
+### [Pausing the Agent for Input](https://docs.copilotkit.ai/vue/strands-typescript/human-in-the-loop/useInterrupt)
+**#17 Error: readResume is not defined (persists in 1.90.2).**
+- **Result (team status document, 2026-12-02 alignment):** ❌. Status set from the team's document (Flow A2); the page is not filmed.
+
+### [Headless Interrupts](https://docs.copilotkit.ai/vue/strands-typescript/human-in-the-loop/headless)
+**#18 The agent backend snippet is missing (persists in 1.90.2).**
+- **Result (team status document, 2026-12-02 alignment):** ❌. Status set from the team's document (Flow A2); the page is not filmed.
+
 ## Minor notes
 
 - **#2** All guide pages: `runtime-url="/api/copilotkit"` 404s on Vite (no proxy or runtime on the Vite origin is shown; the quickstart's runtime is on its own port).
