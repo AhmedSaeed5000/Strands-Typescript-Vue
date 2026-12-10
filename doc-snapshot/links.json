@@ -1,6 +1,6 @@
 {
  "root": "vue/strands-typescript",
- "savedAt": "2026-11-30",
+ "savedAt": "2026-12-10",
  "pages": {
   "/vue/strands-typescript/telemetry": [],
   "/vue/strands-typescript": [
@@ -59,6 +59,7 @@
    "/vue/strands-typescript/backend/runtime-endpoints",
    "/vue/strands-typescript/frontend-tools",
    "/vue/strands-typescript/headless-threads",
+   "/vue/strands-typescript/intelligence/learned-skills",
    "/vue/strands-typescript/intelligence/overview",
    "/vue/strands-typescript/intelligence/quickstart",
    "/vue/strands-typescript/learning",

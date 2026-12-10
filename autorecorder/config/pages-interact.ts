@@ -77,7 +77,7 @@ export const PAGES_INTERACT: PageDefinition[] = [
   {
     id: 'webmcp', name: 'WebMCP (Vue)', videoName: 'WebMcp', videoFile: '18-WebMcp',
     docPath: 'webmcp', route: '/webmcp',
-    ideFile: `${C}/webmcp/OrderSearch.vue`, startLine: 1, endLine: 21,
+    ideFile: `${C}/webmcp/OrderSearch.vue`, startLine: 1, endLine: 19,
     extraTabs: [{ filePath: `${P}/WebmcpApp.vue`, startLine: 1, endLine: 12 }],
     prompt: 'Use the searchOrders tool to find my open orders.',
     waitAfterPromptMs: 5000,

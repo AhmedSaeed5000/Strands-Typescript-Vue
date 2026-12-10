@@ -1,7 +1,7 @@
 # Findings: CopilotKit docs, AWS Strands (TypeScript) + Vue
 
 Open doc defects for https://docs.copilotkit.ai/vue/strands-typescript (Vue 3 + Vite frontend, Strands Agents TypeScript backend over `@ag-ui/aws-strands`), found by following each page verbatim in this harness. **No page has been probed (owner, 2026-11-30: film directly on CI).** Every entry below comes from reading the rendered docs and building the code; those marked *unconfirmed* are not yet confirmed by a run.
-Stack: @copilotkit/vue 1.90.2, @copilotkit/runtime 1.90.2 (npm latest), @ag-ui/client 1.0.5, vue 3.5.46, vite 8.4.0; @strands-agents/sdk 1.27.0, @ag-ui/aws-strands 1.0.2, express 5.3.0, @modelcontextprotocol/sdk 1.32.2, openai 6.49.0 (harness-added, #15); Node 24, npm 11; Microsoft Windows 11 Pro. Docs: https://docs.copilotkit.ai/vue/strands-typescript (snapshot 2026-11-30).
+Stack: @copilotkit/vue 1.90.2, @copilotkit/runtime 1.90.2 (npm latest), @ag-ui/client 1.0.5, vue 3.5.46, vite 8.4.0; @strands-agents/sdk 1.27.0, @ag-ui/aws-strands 1.0.2, express 5.3.0, @modelcontextprotocol/sdk 1.32.2, openai 6.49.0 (harness-added, #15); Node 24, npm 11; Microsoft Windows 11 Pro. Docs: https://docs.copilotkit.ai/vue/strands-typescript (snapshot 2026-12-10).
 
 ## Dev blockers
 
@@ -43,8 +43,8 @@ Stack: @copilotkit/vue 1.90.2, @copilotkit/runtime 1.90.2 (npm latest), @ag-ui/c
 - **#10** Tool Rendering: `WeatherToolCard` reads `parameters.city`, the backend tool's argument is `location`; the tool snippet uses `tool`, `z` and `getWeatherImpl` with no imports or definition, and no agent is shown that mounts it.
 - **#11** MCP Apps: `agents: { default: agent }` uses an undefined `agent`; the server URL is the `mcp.example.com` placeholder.
 - **#12** Governed Actions: no agent shown; `handleApproval` calls `executeSideEffect`, never defined.
-- **#13** WebMCP: `searchOrders()` (the reader's own app function) is never defined.
-- **#14** Shared State: "Streaming partial state updates" says "The sample below is the LangGraph (Python) version." then "Not available for AWS Strands (TypeScript) yet"; its "State streaming" link lands back on Shared State.
+- **#13** WebMCP: `searchOrders()` and `deleteOrder()` (the reader's own app functions) are never defined; the opening and `deleteOrder` snippets show no imports.
+- **#14** Shared State: "Streaming partial state updates" says "The sample below is the LangChain (Python) version." then "Not available for AWS Strands (TypeScript) yet"; its "State streaming" link lands back on Shared State.
 - **#15** Sub-agents (minor part): `tools.ts` uses `OpenAI` (the `openai` package is in no install step), `AIMOCK_CONTEXT`, `ToolResultContext` / `StatePayload` with no imports; the prose talks about "the Built-in Agent example" and "the LangGraph excerpt above".
 
 ## Build-only

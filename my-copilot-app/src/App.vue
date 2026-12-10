@@ -27,6 +27,7 @@ const routes: Record<string, unknown> = {
   "/headless-interrupts": page(() => import("./pages/HeadlessInterruptsApp.vue")),
   "/governed-actions": page(() => import("./pages/GovernedActionsApp.vue")),
   "/webmcp": page(() => import("./pages/WebmcpApp.vue")),
+  "/webmcp-every-tool": page(() => import("./pages/WebmcpEveryToolApp.vue")),
   "/subagents": page(() => import("./pages/SubagentsApp.vue")),
 };
 const Root = routes[location.pathname.replace(/\/$/, "") || "/"] ?? QuickstartApp;
