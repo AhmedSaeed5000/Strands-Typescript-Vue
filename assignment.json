@@ -3,7 +3,14 @@
  "ui": "vue",
  "repo": "Strands-Typescript-Vue",
  "docBase": "https://docs.copilotkit.ai/vue/strands-typescript/",
- "versions": {},
+ "versions": {
+  "@copilotkit/vue": "1.92.0",
+  "@copilotkit/runtime": "1.92.0",
+  "@ag-ui/client": "1.0.5",
+  "vue": "3.5.47",
+  "@strands-agents/sdk": "1.27.0",
+  "@ag-ui/aws-strands": "1.0.3"
+ },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
   "packageManager": "npm 11 (Node 24)"
