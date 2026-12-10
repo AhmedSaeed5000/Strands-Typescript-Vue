@@ -24,12 +24,13 @@
    "child": false,
    "docPath": "",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     1
    ],
    "notes": [
-    "Issue: only sets up BuiltInAgent, never connects a Strands agent."
+    "Issue: only sets up BuiltInAgent, never connects a Strands agent.",
+    "Status ✅ from the team status document (2026-12-09): ⚠️ AWS Strands Starter isn't published in the quickstart. Was ❌; not probed."
    ],
    "links": [],
    "probed": false
@@ -212,14 +213,15 @@
    "child": true,
    "docPath": "shared-state",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     2,
     4,
     14
    ],
    "notes": [
-    "Issue: BoardStateStrandsAgent, the set_notes tool and the agent are never shown; needs guesswork."
+    "Issue: BoardStateStrandsAgent, the set_notes tool and the agent are never shown; needs guesswork.",
+    "Status ✅ from the team status document (2026-12-09): ✅ Working. Was ❌; not probed."
    ],
    "links": [],
    "probed": false

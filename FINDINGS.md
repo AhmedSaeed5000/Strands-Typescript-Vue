@@ -9,11 +9,13 @@ Stack: @copilotkit/vue 1.92.0, @copilotkit/runtime 1.92.0 (npm latest), @ag-ui/c
 **#1 The Vue quickstart never connects a Strands agent.**
 - **Doc:** the page (`/vue/strands-typescript`, the sidebar's Quickstart) is the generic Vue quickstart: `server.ts` registers `default: new BuiltInAgent({ model: "openai:gpt-6-luna", ... })`. Its callout says "Already have an agent? Do not use BuiltInAgent ... use your framework's quickstart for the runtime wiring so it registers your agent instead" (no link), but this page is that quickstart. No `@ag-ui/aws-strands`, `@strands-agents/sdk`, `HttpAgent` or Strands agent anywhere on it; its only backend link (Copilot Runtime) shows a Next.js route with `agents: { // your agents go here }`.
 - **Result:** following the page gives a Vue chat that talks to CopilotKit's own BuiltInAgent, never to a Strands agent. **Confirmed by harness:** every other page runs on `my-copilot-app/server.strands.ts` (`HttpAgent` to `backend/main.ts`, the React quickstart's TypeScript `main.ts`: `StrandsAgent` + `createStrandsApp`), which a Vue reader would have to find and wire alone.
+- **Result (team status document, 2026-12-09):** ✅ (AWS Strands Starter isn't published in the quickstart). Status set from the team's document; the page is filmed (not probed).
 
 ### [Shared State](https://docs.copilotkit.ai/vue/strands-typescript/shared-state)
 **#4 The Strands agent is a set of showcase fragments: base class, tool and agent are never shown** *(from the docs; unconfirmed by a run)*.
 - **Doc:** `export class ShowcaseStrandsAgent extends BoardStateStrandsAgent { ... }`; `toolBehaviors: { set_notes: { stateFromArgs: notesStateFromArgs } }`; `withStateContext` calls `formatPreferencesBlock(state.preferences)`; `notesStateFromArgs` calls `parseToolInput(...)`; "Pass `config` to `ShowcaseStrandsAgent` with your Strands `Agent`."
 - **Result:** `BoardStateStrandsAgent`, `formatPreferencesBlock` and `parseToolInput` are never defined or imported, and the `set_notes` tool that writes the notes is never shown, nor the Strands `Agent` it belongs to. The file does not load as published. **Harness:** `backend/shared-state/src/agent/` stands in `StrandsAgent` for the base class and adds a `set_notes` tool and helpers (all `ADDED:`).
+- **Result (team status document, 2026-12-09):** ✅ (Working). Status set from the team's document; the page is filmed (not probed).
 
 ### [Render agent state in your app](https://docs.copilotkit.ai/vue/strands-typescript/shared-state/rendering-in-app)
 **#5 No agent on either page reads or writes the canvas's `items`** *(from the docs; unconfirmed by a run)*.
